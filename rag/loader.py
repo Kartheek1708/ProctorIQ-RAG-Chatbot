@@ -6,7 +6,9 @@ def load_documents() -> list[Document]:
 
     project_dir = Path(__file__).resolve().parent.parent
 
-    md_files = list(project_dir.rglob("*.md"))
+    data_dir = project_dir / "Data"
+
+    md_files = list(data_dir.rglob("*.md"))
 
     documents = []
 

@@ -19,3 +19,6 @@ frontend/dist/
 # OS files
 .DS_Store
 Thumbs.db
+vector_db_backup/
+# FAISS vector database (required for deployment)
+# Do not ignore vector_db/
